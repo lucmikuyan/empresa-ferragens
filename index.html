@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia das Ferramentas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="titulo">Guia das Ferramentas</h1>
+
+    <nav>
+        <div class="search-box">
+            <input type="text" placeholder="Buscar ferramentas...">
+        </div>
+
+        <a href="#">Início</a>
+        <a href="#artigos">Artigos</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Conhecimento que constrói projetos</h2>
+    <p>Escolha a ferramenta certa com precisão</p>
+</section>
+
+<section class="categorias">
+
+    <h2 class="titulo-categorias">Categorias</h2>
+
+    <div class="carrossel-container">
+
+        <button class="btn left" onclick="moverCarrossel(-1)">❮</button>
+
+        <div class="carrossel">
+            <div class="track">
+
+                <div class="card">
+                    <h3>Martelo</h3>
+                    <p>Impacto e fixação</p>
+                </div>
+
+                <div class="card">
+                    <h3>Chave</h3>
+                    <p>Ajuste de parafusos</p>
+                </div>
+
+                <div class="card">
+                    <h3>Alicate</h3>
+                    <p>Segurar e cortar</p>
+                </div>
+
+                <div class="card">
+                    <h3>Furadeira</h3>
+                    <p>Perfuração precisa</p>
+                </div>
+
+            </div>
+        </div>
+
+        <button class="btn right" onclick="moverCarrossel(1)">❯</button>
+
+    </div>
+</section>
+
+<section class="artigos" id="artigos">
+    <div class="card"><h3>Martelo</h3></div>
+    <div class="card"><h3>Chave</h3></div>
+    <div class="card"><h3>Parafuso</h3></div>
+</section>
+
+<footer>
+    <p>© 2026 Guia das Ferramentas</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
